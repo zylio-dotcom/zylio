@@ -1,2 +1,2 @@
-# zylio
+# zyle
 My personal repository.
